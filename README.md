@@ -1,16 +1,17 @@
 ## Hi there 👋
+I'm Delphine Jebiola 🌟, a passionate **Bioinformatics student** combining biology and programming.
 
-<!--
-**Delphine-ux/Delphine-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧬 Interested in genomics, sequence analysis, and data-driven biology
 
-Here are some ideas to get you started:
+🐍 Python enthusiast, learning to build tools for biological data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Exploring data analysis and bioinformatics algorithms
+
+## Skills 🛠️
+💻 Programming Languages: Python, C, C++, Perl
+
+🧬 Bioinformatics Tools & Databases
+
+🤖 Data Analysis & Visualization
+
+------
